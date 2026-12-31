@@ -162,10 +162,16 @@ filters:
   - vault_bottom$
   - vault_top$
 
-  # 26.2
-  - dried_ghast_$
+  # 26.4.1
+  - $_shelf.png
   # TODO: Maybe add a special handle for shelves to extract their back textures?
   # (can be useful in some builds, but stored in a way unusable without preprocessing)
-  - $_shelf.png
-  - $bed_head_up.png
   - $bed_foot_up.png
+  - $bed_head_up.png
+  - brittle_ice$
+  - dried_ghast_$
+  - icicle$
+  - poplar_door$
+  - poplar_log_top.png
+  - shelf_mushroom$
+  - straw_bed$

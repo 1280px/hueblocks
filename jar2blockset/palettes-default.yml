@@ -8,11 +8,11 @@
 
 palettes:
   - name: 'Default (opaque only)'
-    # Ommiting includes section means "include all blocks (and then exclude ones below)",
-    # and ommiting excludes section means "don't exclude any blocks from the included ones".
-
+    # Ommiting "includes" section means "include all blocks (and then exclude ones below)",
+    # and ommiting "excludes" section means "don't exclude any block from the included ones".
     excludes:
       - $_stained_glass.png
+      - britte_ice$
       - frosted_ice$
       - glass$
       - honey_block$
@@ -22,7 +22,6 @@ palettes:
       - tinted_glass.png
 
   - name: 'Build-friendly blocks'
-
     excludes:
       - $_glazed_terracotta.png
       - $_stained_glass.png
@@ -40,6 +39,7 @@ palettes:
       - carved_pumpkin.png
       - chiseled_bookshelf_empty.png
       - chiseled_bookshelf_occupied.png
+      - chiseled_soulshale.png
       - command_block.png
       - commandBlock.png
       - composter_bottom.png
@@ -103,16 +103,16 @@ palettes:
       - blast_furnace_$
       - blockIron.png
       - bone_block$
-      - calcite.png
+      - calcite$
       - chiseled_deepslate.png
       - chiseled_polished_blackstone.png
       - chiseled_stone_bricks.png
       - chiseled_tuff$
       - clay.png
       - cloth_0.png
+      - cloth_15.png
       - cloth_7.png
       - cloth_8.png
-      - cloth_15.png
       - coal$
       - cobbled_deepslate.png
       - cobblestone.png
@@ -149,16 +149,18 @@ palettes:
       - pale_oak_trapdoor.png
       - piston_bottom.png
       - polished_blackstone$
+      - polished_calcite$
       - polished_deepslate.png
       - polished_tuff.png
-      - quartzblock_$
+      - poplar_planks.png
       - quartz_$
-      - reinforced_deepslate$
+      - quartzblock_$
       - smithing_table_top.png
       - smoker_bottom.png
       - smoker_top.png
       - smooth_basalt.png
       - smooth_stone$
+      - snow$
       - stone_andesite$
       - stone_bricks.png
       - stone_diorite$
@@ -168,6 +170,7 @@ palettes:
       - stonecutter_bottom.png
       - stoneslab_$
       - stripped_pale_oak_$
+      - stripped_poplar_$
       - tinted_glass.png
       - tree_birch.png
       - tuff$
@@ -191,6 +194,7 @@ palettes:
       - white_terracotta.png
 
   - name: 'Overworld natural blocks'
+    # Taken from https://minecraft.wiki/w/Overworld#Blocks (excluding blocks from Structures)
     includes:
       - $_coral_block.png
       - $_log_top.png
@@ -239,7 +243,6 @@ palettes:
       - mud.png
       - muddy_mangrove_roots$
       - mushroom_$
-      - mycelium$
       - mycel$
       - obsidian.png
       - orange_terracotta.png
@@ -254,10 +257,10 @@ palettes:
       - sand$
       - sculk$
       - smooth_basalt.png
-      - stone.png
       - stone_andesite.png
       - stone_diorite.png
       - stone_granite.png
+      - stone.png
       - sulfur.png
       - terracotta.png
       - tree_$
@@ -267,6 +270,7 @@ palettes:
 
     excludes:
       - $_smooth.png
+      - chiseled_packed_ice.png
       - crimson_$
       - deepslate_bricks.png
       - deepslate_tiles.png
@@ -277,9 +281,20 @@ palettes:
       - quartz_ore.png
       - red_sandstone_carved.png
       - sandstone_carved.png
+      - stripped_acacia_log.png
+      - stripped_birch_log.png
+      - stripped_cherry_log.png
+      - stripped_dark_oak_log.png
+      - stripped_jungle_log.png
+      - stripped_mangrove_log.png
+      - stripped_oak_log.png
+      - stripped_pale_oak_log.png
+      - stripped_poplar_log.png
+      - stripped_spruce_log.png
       - warped_$
 
   - name: 'Nether + End blocks'
+  # Taken from https://minecraft.wiki/w/Nether#Blocks and https://minecraft.wiki/w/End#Blocks
     includes:
       - $_wart_block.png
       - $nether_brick.png
